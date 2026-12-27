@@ -1,0 +1,165 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * FORMA. design system
+ * Paleta: oliva #345B49 · beige #DDD0BC · marfil #F3EFE7 · piedra #AAA9A2 · grafito #343B37
+ */
+
+@theme inline {
+  --font-display: "Instrument Serif", "Times New Roman", serif;
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 2px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+
+  --color-olive: var(--olive);
+  --color-olive-deep: var(--olive-deep);
+  --color-beige: var(--beige);
+  --color-ivory: var(--ivory);
+  --color-stone: var(--stone);
+  --color-graphite: var(--graphite);
+  --color-overlay: var(--overlay);
+
+  --color-chart-1: var(--olive);
+  --color-chart-2: var(--beige);
+  --color-chart-3: var(--stone);
+  --color-chart-4: var(--graphite);
+  --color-chart-5: var(--olive-deep);
+  --color-sidebar: var(--ivory);
+  --color-sidebar-foreground: var(--graphite);
+  --color-sidebar-primary: var(--olive);
+  --color-sidebar-primary-foreground: var(--ivory);
+  --color-sidebar-accent: var(--beige);
+  --color-sidebar-accent-foreground: var(--graphite);
+  --color-sidebar-border: var(--border);
+  --color-sidebar-ring: var(--olive);
+}
+
+:root {
+  --radius: 2px;
+
+  --olive: oklch(0.436 0.054 163.1);
+  --olive-deep: oklch(0.36 0.045 163);
+  --beige: oklch(0.863 0.031 78.8);
+  --ivory: oklch(0.953 0.011 84.6);
+  --stone: oklch(0.734 0.01 100);
+  --graphite: oklch(0.344 0.012 160.7);
+  --overlay: oklch(0.22 0.012 160);
+
+  --background: var(--ivory);
+  --foreground: var(--graphite);
+  --card: oklch(0.975 0.008 84.6);
+  --card-foreground: var(--graphite);
+  --popover: var(--ivory);
+  --popover-foreground: var(--graphite);
+  --primary: var(--olive);
+  --primary-foreground: var(--ivory);
+  --secondary: var(--beige);
+  --secondary-foreground: var(--graphite);
+  --muted: oklch(0.91 0.02 82);
+  --muted-foreground: oklch(0.45 0.012 160);
+  --accent: var(--beige);
+  --accent-foreground: var(--graphite);
+  --destructive: oklch(0.52 0.14 32);
+  --destructive-foreground: var(--ivory);
+  --border: oklch(0.83 0.02 82);
+  --input: oklch(0.8 0.02 82);
+  --ring: var(--olive);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    line-height: 0.95;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-olive);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Utilidades de marca */
+@utility font-display {
+  font-family: var(--font-display);
+}
+@utility label-tech {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+@utility hero-scrim {
+  background:
+    linear-gradient(
+      to top,
+      color-mix(in oklab, var(--overlay) 88%, transparent) 0%,
+      color-mix(in oklab, var(--overlay) 35%, transparent) 45%,
+      color-mix(in oklab, var(--overlay) 10%, transparent) 70%,
+      color-mix(in oklab, var(--overlay) 45%, transparent) 100%
+    );
+}
+@utility rule-line {
+  border-top: 1px solid currentColor;
+  opacity: 0.25;
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
