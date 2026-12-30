@@ -15,10 +15,10 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/agenda")({
   head: () => ({
     meta: [
-      { title: "Agenda — Reservá tu turno | FORMA. Barber Studio" },
-      { name: "description", content: "Elegí barbero o primera disponibilidad, fecha y hora. Agenda de demostración con disponibilidad simulada." },
+      { title: "Agenda — Reserva tu turno | FORMA. Barber Studio" },
+      { name: "description", content: "Elige barbero o primera disponibilidad, fecha y hora. Agenda de demostración con disponibilidad simulada." },
       { property: "og:title", content: "Agenda — FORMA. Barber Studio" },
-      { property: "og:description", content: "Elegí tu barbero, día y hora. Demo con disponibilidad simulada." },
+      { property: "og:description", content: "Elige tu barbero, día y hora. Demo con disponibilidad simulada." },
     ],
   }),
   component: Agenda,
@@ -55,8 +55,8 @@ function Agenda() {
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     const errs: typeof errors = {};
-    if (name.trim().length < 2) errs.name = "Ingresá tu nombre.";
-    if (contact.trim().length < 6) errs.contact = "Ingresá un celular o email para contactarte.";
+    if (name.trim().length < 2) errs.name = "Ingresa tu nombre.";
+    if (contact.trim().length < 6) errs.contact = "Ingresa un teléfono o correo electrónico para contactarte.";
     setErrors(errs);
     if (Object.keys(errs).length || !slot || !date) return;
     const r = await provider.createBooking({ barberId: slot.barberId, date, time: slot.time, name, contact });
@@ -85,7 +85,7 @@ function Agenda() {
           </dl>
           <p className="mt-8 max-w-lg text-ivory/80">
             Esto es una demostración: <strong>no se registró ninguna reserva</strong> y tus datos no se enviaron ni
-            guardaron. Con la agenda conectada, acá llegaría la confirmación real.
+            guardaron. Con la agenda conectada, aquí llegaría la confirmación real.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Button variant="hero" size="lg" onClick={reset}>Probar otra reserva</Button>
@@ -100,7 +100,7 @@ function Agenda() {
     <div className="bg-ivory pt-16 md:pt-20">
       <div className="mx-auto grid max-w-[1200px] gap-10 px-5 py-12 md:px-10 md:py-20 lg:grid-cols-[1fr_320px]">
         <div>
-          <h1 className="text-[clamp(3rem,8vw,6rem)] leading-[0.9]">Reservá tu turno</h1>
+          <h1 className="text-[clamp(3rem,8vw,6rem)] leading-[0.9]">Reserva tu turno</h1>
           <DemoNotice className="mt-6 max-w-2xl">
             Agenda de demostración: la disponibilidad es simulada y la confirmación no genera una reserva real.
           </DemoNotice>
@@ -178,7 +178,7 @@ function Agenda() {
               <fieldset>
                 <legend className="font-display text-4xl">¿A qué hora?</legend>
                 {result && !result.ok && result.reason === "taken" && (
-                  <p role="alert" className="mt-4 text-sm text-destructive">Ese horario se acaba de ocupar. Elegí otro.</p>
+                  <p role="alert" className="mt-4 text-sm text-destructive">Ese horario se acaba de ocupar. Elige otro.</p>
                 )}
                 {slots === null ? (
                   <p className="mt-6 text-muted-foreground" aria-live="polite">Buscando horarios…</p>
@@ -219,7 +219,7 @@ function Agenda() {
                     {errors.name && <p id="name-err" className="mt-1 text-sm text-destructive">{errors.name}</p>}
                   </div>
                   <div>
-                    <Label htmlFor="contact">Celular o email</Label>
+                    <Label htmlFor="contact">Teléfono o correo electrónico</Label>
                     <Input id="contact" autoComplete="tel" value={contact} onChange={(e) => setContact(e.target.value)} aria-invalid={!!errors.contact} aria-describedby={errors.contact ? "contact-err" : "contact-help"} className="mt-2 h-12 rounded-sm bg-card" />
                     {errors.contact ? <p id="contact-err" className="mt-1 text-sm text-destructive">{errors.contact}</p> : <p id="contact-help" className="mt-1 text-xs text-muted-foreground">En la demo no se guarda ni se envía.</p>}
                   </div>
@@ -236,7 +236,7 @@ function Agenda() {
             <Row k="Barbero" v={barberId === "any" ? (slot ? `${barberName(slot.barberId)} (primera disp.)` : "Primera disponibilidad") : barberName(barberId)} />
             <Row k="Día" v={date ? format(new Date(`${date}T12:00`), "EEE d MMM", { locale: es }) : undefined} />
             <Row k="Hora" v={slot?.time} />
-            <Row k="Servicio" v="Lo definís en la silla" />
+            <Row k="Servicio" v="Lo defines en la silla" />
           </dl>
           {step > 0 && <button onClick={reset} className="mt-6 text-sm underline underline-offset-4">Empezar de nuevo</button>}
         </aside>

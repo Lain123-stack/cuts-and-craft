@@ -63,12 +63,12 @@ export type Product = {
 };
 
 export const products: Product[] = [
-  { id: "arcilla", name: "Arcilla texturizadora", category: "Peinado", price: 890, size: "80 g", image: pClay, short: "Fijación alta, acabado mate. Para cortes con volumen y movimiento.", hold: "Alta", finish: "Mate", howTo: "Sobre pelo seco, una porción chica entre las manos. Trabajá desde la raíz." },
-  { id: "pomada", name: "Pomada clásica", category: "Peinado", price: 790, size: "100 g", image: pPomade, short: "Brillo medio y control para peinados prolijos.", hold: "Media", finish: "Brillo medio", howTo: "Pelo húmedo o seco. Peiná con peine fino para líneas marcadas." },
-  { id: "spray-sal", name: "Spray sal marina", category: "Peinado", price: 690, size: "200 ml", image: pSpray, short: "Textura de playa sin endurecer. Ideal como pre-peinado.", hold: "Ligera", finish: "Natural", howTo: "4–6 pulverizaciones en pelo húmedo, secá con secador o al aire." },
-  { id: "shampoo", name: "Shampoo diario", category: "Lavado", price: 750, size: "300 ml", image: pShampoo, short: "Limpieza suave para uso diario. Sin sensación pesada.", howTo: "Masajeá en cuero cabelludo húmedo y enjuagá. Repetí si usás producto." },
-  { id: "acondicionador", name: "Acondicionador ligero", category: "Lavado", price: 750, size: "200 ml", image: pConditioner, short: "Desenreda y suaviza sin quitar cuerpo al pelo corto.", howTo: "Medios y puntas, dejá actuar 2 minutos y enjuagá." },
-  { id: "aceite-barba", name: "Aceite para barba", category: "Barba", price: 820, size: "30 ml", image: pOil, short: "Hidrata piel y barba, reduce picazón. Aroma amaderado suave.", howTo: "3–5 gotas en la palma, distribuí en la barba y peiná." },
+  { id: "arcilla", name: "Arcilla texturizadora", category: "Peinado", price: 890, size: "80 g", image: pClay, short: "Fijación alta, acabado mate. Para cortes con volumen y movimiento.", hold: "Alta", finish: "Mate", howTo: "Sobre pelo seco, una porción pequeña entre las manos. Trabaja desde la raíz." },
+  { id: "pomada", name: "Pomada clásica", category: "Peinado", price: 790, size: "100 g", image: pPomade, short: "Brillo medio y control para peinados cuidados.", hold: "Media", finish: "Brillo medio", howTo: "Pelo húmedo o seco. Peina con peine fino para líneas marcadas." },
+  { id: "spray-sal", name: "Spray sal marina", category: "Peinado", price: 690, size: "200 ml", image: pSpray, short: "Textura de playa sin endurecer. Ideal como pre-peinado.", hold: "Ligera", finish: "Natural", howTo: "4–6 pulverizaciones en pelo húmedo, seca con secador o al aire." },
+  { id: "shampoo", name: "Shampoo diario", category: "Lavado", price: 750, size: "300 ml", image: pShampoo, short: "Limpieza suave para uso diario. Sin sensación pesada.", howTo: "Masajea el cuero cabelludo húmedo y enjuaga. Repite si usas producto." },
+  { id: "acondicionador", name: "Acondicionador ligero", category: "Lavado", price: 750, size: "200 ml", image: pConditioner, short: "Desenreda y suaviza sin quitar cuerpo al pelo corto.", howTo: "Medios y puntas, deja actuar 2 minutos y enjuaga." },
+  { id: "aceite-barba", name: "Aceite para barba", category: "Barba", price: 820, size: "30 ml", image: pOil, short: "Hidrata piel y barba, reduce picazón. Aroma amaderado suave.", howTo: "3–5 gotas en la palma, distribuye en la barba y peina." },
 ];
 
 export const categories: Category[] = ["Peinado", "Lavado", "Barba"];

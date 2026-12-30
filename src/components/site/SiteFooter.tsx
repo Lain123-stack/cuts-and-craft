@@ -27,7 +27,7 @@ export function SiteFooter() {
             {site.whatsappNumber ? <a href={`https://wa.me/${site.whatsappNumber}`} className="hover:underline">WhatsApp</a> : <span className="text-ivory/50">WhatsApp · pendiente</span>}
           </div>
           <div className="col-span-2 flex flex-col gap-3 md:col-span-1">
-            <span className="label-tech text-stone">Visitanos</span>
+            <span className="label-tech text-stone">Visítanos</span>
             <span className="text-ivory/70">{site.city}</span>
             <span className="text-ivory/50">Dirección a confirmar</span>
           </div>

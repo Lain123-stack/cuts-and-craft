@@ -67,7 +67,7 @@ export function SiteHeader() {
             )}
           </Link>
           <Button asChild variant={overHero ? "hero" : "ink"} size="sm" className="hidden h-10 px-5 sm:inline-flex">
-            <Link to="/agenda">Reservá tu turno</Link>
+            <Link to="/agenda">Reserva tu turno</Link>
           </Button>
           <button
             type="button"
@@ -94,7 +94,7 @@ export function SiteHeader() {
             ))}
           </ul>
           <Button asChild variant="default" size="xl" className="mt-8 w-full uppercase tracking-[0.14em] text-xs">
-            <Link to="/agenda">Reservá tu turno</Link>
+            <Link to="/agenda">Reserva tu turno</Link>
           </Button>
         </nav>
       )}

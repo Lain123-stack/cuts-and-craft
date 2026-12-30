@@ -13,7 +13,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "FORMA. Barber Studio — El estilo te define" },
-      { name: "description", content: "Barbería contemporánea en Montevideo (demo). Cortes, barba y productos de grooming. Reservá tu turno con tu barbero." },
+      { name: "description", content: "Barbería contemporánea en Montevideo (demo). Cortes, barba y productos de grooming. Reserva tu turno con tu barbero." },
       { property: "og:title", content: "FORMA. Barber Studio — El estilo te define" },
       { property: "og:description", content: "Barbería contemporánea. Cortes, barba y grooming. Sitio demo." },
     ],
@@ -43,7 +43,7 @@ function Home() {
           </h1>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row">
             <Button asChild variant="hero" size="xl">
-              <Link to="/agenda">Reservá tu turno</Link>
+              <Link to="/agenda">Reserva tu turno</Link>
             </Button>
             <Link to="/tienda" className="text-sm text-ivory/85 underline-offset-8 hover:underline">
               Ver The Grooming Shop
@@ -69,8 +69,8 @@ function Home() {
               <em className="text-olive">Cada uno con su agenda.</em>
             </h2>
             <p className="mt-8 max-w-md text-base leading-relaxed text-graphite/80">
-              En FORMA. cada barbero tiene su silla fija y su propio calendario. Elegís con quién
-              te atendés —o tomás el primer lugar libre— y el corte lo charlan en la silla.
+              En FORMA. cada barbero tiene su silla fija y su propio calendario. Eliges con quién
+              te atiendes —o tomas el primer lugar libre— y el corte lo conversan en la silla.
             </p>
             <ul className="mt-10 divide-y divide-graphite/15 border-y border-graphite/15">
               {barbers.map((b) => (
@@ -93,7 +93,7 @@ function Home() {
           <div className="md:col-span-4">
             <h2 className="text-[clamp(2.75rem,6vw,5.5rem)]">Carta</h2>
             <p className="mt-6 max-w-xs text-sm text-ivory/75">
-              Precios indicativos en pesos uruguayos. Al reservar no necesitás elegir servicio.
+              Precios indicativos en pesos uruguayos. Al reservar no necesitas elegir servicio.
             </p>
           </div>
           <dl className="md:col-span-8">
@@ -129,7 +129,7 @@ function Home() {
             <Link to="/agenda" className="group flex items-end justify-between border-b border-border bg-graphite px-5 py-12 text-ivory md:px-10">
               <span>
                 <span className="block text-sm text-ivory/60">Agenda</span>
-                <span className="font-display text-5xl md:text-6xl">Elegí silla y hora</span>
+                <span className="font-display text-5xl md:text-6xl">Elige silla y hora</span>
               </span>
               <ArrowUpRight className="size-8 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </Link>

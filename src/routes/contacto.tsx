@@ -41,7 +41,7 @@ function Contact() {
         <SmartImage src={interior} alt="Interior de FORMA. con sillas de barbero y paredes verde oliva" width={1536} height={1024} className="h-[60svh] min-h-[380px] w-full object-cover" />
         <div className="mx-auto max-w-[1440px] px-5 md:px-10">
           <h1 className="mt-6 text-[clamp(3.5rem,12vw,11rem)] leading-[0.85] text-graphite">
-            Pasá <em className="text-olive">por casa.</em>
+            Pasa a <em className="text-olive">visitarnos.</em>
           </h1>
         </div>
       </section>
@@ -49,8 +49,8 @@ function Contact() {
       <section className="mx-auto grid max-w-[1440px] gap-14 px-5 py-16 md:grid-cols-12 md:px-10 md:py-24">
         <div className="md:col-span-5">
           <p className="text-lg leading-relaxed">
-            Un estudio chico, de tres sillas, con luz natural y música baja. Venís, te sentás con
-            tu barbero de siempre y salís con el corte que charlaron. Preferimos trabajar con turno
+            Un estudio pequeño, de tres sillas, con luz natural y música baja. Vienes, te sientas con
+            tu barbero de siempre y sales con el corte que conversaron. Preferimos trabajar con turno
             para no hacerte esperar.
           </p>
           <DemoNotice className="mt-8">
@@ -83,7 +83,7 @@ function Contact() {
 
       <section className="bg-olive text-ivory">
         <div className="mx-auto max-w-[1440px] px-5 py-16 md:px-10 md:py-24">
-          <h2 className="text-[clamp(2.5rem,6vw,5rem)]">Escribinos</h2>
+          <h2 className="text-[clamp(2.5rem,6vw,5rem)]">Escríbenos</h2>
           <ul className="mt-10 divide-y divide-ivory/20 border-y border-ivory/20">
             {channels.map((c) => (
               <li key={c.label}>
@@ -107,7 +107,7 @@ function Contact() {
       <section className="mx-auto grid max-w-[1440px] gap-10 px-5 py-16 md:grid-cols-3 md:px-10 md:py-24">
         <div>
           <h2 className="text-3xl">Si es tu primera vez</h2>
-          <p className="mt-3 text-sm text-graphite/80">Traé una foto de referencia si tenés. Si no, lo resolvemos en la silla.</p>
+          <p className="mt-3 text-sm text-graphite/80">Trae una foto de referencia si tienes una. Si no, lo resolvemos en la silla.</p>
         </div>
         <div>
           <h2 className="text-3xl">Puntualidad</h2>
@@ -116,7 +116,7 @@ function Contact() {
         <div>
           <h2 className="text-3xl">El equipo</h2>
           <p className="mt-3 text-sm text-graphite/80">{barbers.map((b) => b.name).join(", ")} — una silla cada uno.</p>
-          <Button asChild variant="ink" size="lg" className="mt-6"><Link to="/agenda">Reservá tu turno</Link></Button>
+          <Button asChild variant="ink" size="lg" className="mt-6"><Link to="/agenda">Reserva tu turno</Link></Button>
         </div>
       </section>
     </div>

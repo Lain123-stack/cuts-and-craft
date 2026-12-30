@@ -115,7 +115,7 @@ function Shop() {
           <div className="bg-beige p-6 lg:sticky lg:top-40">
             <h2 id="cart-title" className="text-4xl">Tu selección</h2>
             {cart.lines.length === 0 ? (
-              <p className="mt-4 text-sm text-graphite/70">Todavía no agregaste productos.</p>
+              <p className="mt-4 text-sm text-graphite/70">Aún no has agregado productos.</p>
             ) : (
               <ul className="mt-6 divide-y divide-graphite/15">
                 {cart.lines.map((l) => (
@@ -143,7 +143,7 @@ function Shop() {
               <>
                 <Button size="lg" className="mt-6 w-full" disabled>Consultar por WhatsApp</Button>
                 <DemoNotice className="mt-4">
-                  WhatsApp sin configurar. Definí <code className="font-mono text-xs">VITE_WHATSAPP_NUMBER</code> para activar la consulta prellenada.
+                  WhatsApp sin configurar. Define <code className="font-mono text-xs">VITE_WHATSAPP_NUMBER</code> para activar la consulta precargada.
                 </DemoNotice>
               </>
             )}

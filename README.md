@@ -11,7 +11,7 @@ Sitio demo multipágina para barberías: `/` home, `/tienda` The Grooming Shop, 
 ## Variables de entorno
 | Variable | Uso |
 |---|---|
-| `VITE_WHATSAPP_NUMBER` | Número internacional sin `+` (ej. `598…`). Activa consultas prellenadas en tienda y contacto. |
+| `VITE_WHATSAPP_NUMBER` | Número internacional sin `+` (ej. `598…`). Activa consultas precargadas en tienda y contacto. |
 | `VITE_INSTAGRAM_URL` | URL completa del perfil. |
 | `VITE_TIKTOK_URL` | URL completa del perfil. |
 

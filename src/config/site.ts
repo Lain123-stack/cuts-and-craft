@@ -1,5 +1,5 @@
 /**
- * Configuración central de la marca. Editá este archivo para personalizar la demo
+ * Configuración central de la marca. Edita este archivo para personalizar la demo
  * para otra barbería. Los datos de contacto reales NO se inventan: quedan en null
  * hasta que el negocio los provea (o vía variables VITE_*).
  */
